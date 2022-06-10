@@ -5,4 +5,4 @@
 
 **Outros**
 
-[]() <br>
+[ReactJS em 2022 para iniciantes](https://www.youtube.com/watch?v=yo5rQJqbBe4) <br>
