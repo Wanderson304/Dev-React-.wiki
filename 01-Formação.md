@@ -9,3 +9,5 @@
 
 **Outros**
 
+01 - [MERN Stack Full Course (free)](https://www.youtube.com/watch?v=KNZZZ3pbqco) <br>
+
