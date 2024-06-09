@@ -1,6 +1,6 @@
 **Formação**
 
-01 - [Curso de React Para Completos Iniciantes](https://www.youtube.com/watch?v=ErjWNvP6mko) <br>
+01 - [Curso de React Para Completos Iniciantes](https://www.youtube.com/watch?v=ErjWNvP6mko) - 00:45:00<br>
 01 - [React fundamental - crie o seu primeiro projeto!](https://www.udemy.com/course/react-fundamental-crie-o-seu-primeiro-projeto/) <br>
 01 - [ReactJS em 2022 para iniciantes](https://www.youtube.com/watch?v=yo5rQJqbBe4) <br>
 02 - [Curso de React ](https://www.youtube.com/watch?v=1LhX2u6_BJE&list=PLx4x_zx8csUh752BVDGZkxYpY9lS40fyC) <br>
