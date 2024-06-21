@@ -1,7 +1,7 @@
 **Projetos**
 
-01 - [Curso de React Para Completos Iniciantes](https://www.youtube.com/watch?v=ErjWNvP6mko) - 01:00:00<br>
-[Clone do NETFLIX em REACTJS para Iniciantes](https://www.youtube.com/watch?v=tBweoUiMsDg) <br>
+[Curso de React Para Completos Iniciantes](https://www.youtube.com/watch?v=ErjWNvP6mko) - OK <br>
+[Clone do NETFLIX em REACTJS para Iniciantes](https://www.youtube.com/watch?v=tBweoUiMsDg)  - ... <br>
 [Homepage da Tesla com ReactJS | UI Clone #14](https://www.youtube.com/watch?v=Mf4Se4ZGcG8) <br>
 [Clone do Whatsapp + Firebase em ReactJS para iniciantes](https://www.youtube.com/watch?v=BkX4niTo9Ow) <br>
 [CRIANDO UM APP DO ZERO COM REACT.JS (COM ÍNDICE - 2020)](https://www.youtube.com/watch?v=LGf2KJg20lg) <br>
